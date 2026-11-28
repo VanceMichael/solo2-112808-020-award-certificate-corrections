@@ -6,6 +6,27 @@
     "delegate": "Rel4",
     "witness_ref": "W17",
     "handed_at": "2026-12-04T09:55:00+08:00",
-    "reported_at": "2026-12-04T10:45:00+08:00"
+    "reported_at": "2026-12-04T10:45:00+08:00",
+    "item_kind": "certificate"
+  },
+  {
+    "id": "E2",
+    "honor": "H1",
+    "physical_ref": "MED-006",
+    "delegate": "Rel5",
+    "witness_ref": "W18",
+    "handed_at": "2026-12-04T11:15:00+08:00",
+    "reported_at": "2026-12-04T11:30:00+08:00",
+    "item_kind": "medal"
+  },
+  {
+    "id": "E3",
+    "honor": "H1",
+    "physical_ref": "T51-023",
+    "delegate": "Rel5",
+    "witness_ref": "W19",
+    "handed_at": "2026-12-04T11:18:00+08:00",
+    "reported_at": "2026-12-04T11:31:00+08:00",
+    "item_kind": "certificate"
   }
 ]

@@ -82,13 +82,6 @@ const references = [
   ],
   [
     "station_facts",
-    "physical_ref",
-    "",
-    "prints",
-    "physical_ref"
-  ],
-  [
-    "station_facts",
     "delegate",
     "",
     "authority",
@@ -114,6 +107,13 @@ const references = [
     "",
     "cert_registry",
     "reference"
+  ],
+  [
+    "station_facts",
+    "witness_ref",
+    "",
+    "station_checks",
+    "id"
   ]
 ];
 
@@ -131,6 +131,15 @@ test('来源中用于关联的记录编号可定位', () => {
   }
 });
 
-test('原始材料保留相关记录的关联或时点', () => {
+test('原始资料可按业务编号和时点交叉核对', () => {
   assert.ok(Date.parse(samples.station_facts.find((row) => row.id === 'E1').reported_at) > Date.parse(samples.changes.find((row) => row.id === 'V1').decided_at));
+  assert.ok(samples.station_facts.filter(({ item_kind }) => item_kind === 'certificate').every(
+    ({ honor, physical_ref }) => samples.prints.some((row) => row.honor === honor && row.physical_ref === physical_ref)));
+  const grant = samples.authority.find(({ delegate }) => delegate === 'Rel5');
+  const handoffs = samples.station_facts.filter(({ delegate }) => delegate === grant.delegate);
+  assert.equal(new Set(handoffs.map(({ item_kind }) => item_kind)).size, 2);
+  assert.equal(grant.scope, 'medal');
+  assert.ok(handoffs.every(({ witness_ref }) => samples.station_checks.some(
+    ({ id, delegate }) => id === witness_ref && delegate === grant.delegate)));
+  assert.ok(samples.verifications.find(({ id }) => id === 'W3').occurred_at > samples.changes.find(({ id }) => id === 'V2').decided_at);
 });

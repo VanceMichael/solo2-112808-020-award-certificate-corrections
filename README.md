@@ -23,7 +23,12 @@ honors 的 recipient 为机构内部唯一编号，public_name 允许多个 reci
 - `changes` 包含 `id`、`honor`、`kind`、`new_name`、`public_mask`、`decided_at`。
 - `authority` 包含 `id`、`honor`、`delegate`、`scope`、`valid_from`、`valid_to`。
 - `prints` 包含 `id`、`honor`、`physical_ref`、`release_version`、`printer_state`。
-- `station_facts` 包含 `id`、`honor`、`physical_ref`、`delegate`、`witness_ref`、`handed_at`、`reported_at`。
+- `station_facts` 包含 `id`、`honor`、`physical_ref`、`delegate`、`witness_ref`、`handed_at`、`reported_at`、`item_kind`。
 - `cert_registry` 包含 `id`、`honor`、`reference`、`revision`。
 - `release_policies` 包含 `id`、`honor`、`audience`、`type`。
 - `verifications` 包含 `id`、`reference`、`purpose`、`audience`、`occurred_at`。
+
+`station_checks` witness_ref 在站点签收记录使用，对应当班核验人看到的原始核对材料。identity_match 只代表眼前人员身份已确认，不能说明其有权代收某物。
+
+station_facts 的 item_kind 说明所记载的物品。证书实体号在 prints 查，纪念物实体号独立编制。
+- `station_checks` 包含 `id`、`honor`、`delegate`、`identity_match`、`checked_at`。

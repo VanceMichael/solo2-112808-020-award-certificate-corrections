@@ -1,0 +1,23 @@
+[
+  {
+    "id": "W17",
+    "honor": "H1",
+    "delegate": "Rel4",
+    "identity_match": true,
+    "checked_at": "2026-12-04T09:54:00+08:00"
+  },
+  {
+    "id": "W18",
+    "honor": "H1",
+    "delegate": "Rel5",
+    "identity_match": true,
+    "checked_at": "2026-12-04T11:14:00+08:00"
+  },
+  {
+    "id": "W19",
+    "honor": "H1",
+    "delegate": "Rel5",
+    "identity_match": true,
+    "checked_at": "2026-12-04T11:17:00+08:00"
+  }
+]

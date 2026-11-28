@@ -6,5 +6,6 @@
   "station_facts",
   "cert_registry",
   "release_policies",
-  "verifications"
+  "verifications",
+  "station_checks"
 ]
