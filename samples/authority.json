@@ -1,0 +1,18 @@
+[
+  {
+    "id": "A1",
+    "honor": "H1",
+    "delegate": "Rel4",
+    "scope": "certificate",
+    "valid_from": "2026-12-04T08:00:00+08:00",
+    "valid_to": "2026-12-04T10:30:00+08:00"
+  },
+  {
+    "id": "A2",
+    "honor": "H1",
+    "delegate": "Rel5",
+    "scope": "medal",
+    "valid_from": "2026-12-04T10:30:00+08:00",
+    "valid_to": "2026-12-04T13:45:00+08:00"
+  }
+]

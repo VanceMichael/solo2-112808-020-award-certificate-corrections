@@ -1,0 +1,16 @@
+[
+  {
+    "id": "W1",
+    "reference": "K-3310",
+    "purpose": "registration",
+    "audience": "SocietyB",
+    "occurred_at": "2026-12-04T09:10:00+08:00"
+  },
+  {
+    "id": "W2",
+    "reference": "K-3311",
+    "purpose": "public_check",
+    "audience": "public",
+    "occurred_at": "2026-12-04T10:45:00+08:00"
+  }
+]

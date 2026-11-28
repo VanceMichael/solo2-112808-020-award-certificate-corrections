@@ -1,0 +1,23 @@
+[
+  {
+    "id": "P1",
+    "honor": "H1",
+    "physical_ref": "T48-006",
+    "release_version": 1,
+    "printer_state": "delivered"
+  },
+  {
+    "id": "P2",
+    "honor": "H1",
+    "physical_ref": "T51-023",
+    "release_version": 2,
+    "printer_state": "unknown"
+  },
+  {
+    "id": "P3",
+    "honor": "H2",
+    "physical_ref": "T48-007",
+    "release_version": 1,
+    "printer_state": "delivered"
+  }
+]

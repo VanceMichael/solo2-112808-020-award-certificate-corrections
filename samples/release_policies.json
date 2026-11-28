@@ -1,0 +1,20 @@
+[
+  {
+    "id": "K1",
+    "honor": "H1",
+    "audience": "public",
+    "type": "registered_name"
+  },
+  {
+    "id": "K2",
+    "honor": "H1",
+    "audience": "SocietyB",
+    "type": "validity_only"
+  },
+  {
+    "id": "K3",
+    "honor": "H2",
+    "audience": "public",
+    "type": "registered_name"
+  }
+]

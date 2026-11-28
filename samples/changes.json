@@ -1,0 +1,18 @@
+[
+  {
+    "id": "V1",
+    "honor": "H1",
+    "kind": "amend_name",
+    "new_name": "许晨",
+    "public_mask": false,
+    "decided_at": "2026-12-04T10:00:00+08:00"
+  },
+  {
+    "id": "V2",
+    "honor": "H1",
+    "kind": "limit_visibility",
+    "new_name": null,
+    "public_mask": true,
+    "decided_at": "2026-12-04T11:20:00+08:00"
+  }
+]

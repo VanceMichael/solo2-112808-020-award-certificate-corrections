@@ -1,0 +1,16 @@
+[
+  {
+    "id": "H1",
+    "recipient": "P81",
+    "public_name": "许辰",
+    "category": "Community",
+    "release_version": 1
+  },
+  {
+    "id": "H2",
+    "recipient": "P82",
+    "public_name": "许辰",
+    "category": "Service",
+    "release_version": 1
+  }
+]
